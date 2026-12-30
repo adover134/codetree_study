@@ -8,6 +8,6 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
         if (a == 5) print('A');
-        else if (a % 2 == 0) print('B');
+        if (a % 2 == 0) print('B');
     }
 }
