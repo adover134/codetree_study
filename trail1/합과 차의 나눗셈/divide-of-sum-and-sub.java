@@ -4,6 +4,6 @@ public class Main {
         // Please write your code here.
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt(), b = sc.nextInt();
-        System.out.printf("%.2f", (double)(a + b) / (a - b));
+        System.out.printf("%.2f", (float)(a + b) / (a - b));
     }
 }
